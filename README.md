@@ -1,61 +1,75 @@
 # Hi, I'm Ali Naif Al-Tam 👋
 
-Aspiring AI Software Engineer | Final-Year CS Student (AI/ML Specialization) at Symbiosis Institute of Technology, Pune
+**AI Software Engineer · Full-Stack & GenAI Developer** — Final-year B.Tech CSE (AI/ML Specialization) at Symbiosis Institute of Technology, Pune
 
-I build intelligent software applications, multi-agent systems, and production backends — bridging foundation models with real-world user interfaces. Alongside GenAI and full-stack software, I have an expanding interest in designing real-time, device-connected backends and IoT data pipelines.
+I build AI systems that hold up outside a notebook: multi-agent pipelines with LangGraph, security tooling for AI-generated code, OCR and document intelligence, and production backends behind real apps. I also enjoy real-time, device-connected systems — MQTT telemetry, IoT pipelines and live dashboards.
 
 ## 🔭 Currently Building
 
-- **AI Supply Chain Guardian** — A multi-agent DevSecOps platform built with **LangGraph** and **FastAPI** that verifies AI-generated code before ingestion. Features *CipherGuard* for detecting AI-hallucinated software dependencies (slopsquatting).
-- **[YIDIE](https://github.com/alialtam)** — An AI document intelligence engine for Yemeni national identity documents, combining modular OCR with automated information extraction and validation APIs.
+- **YIDIE — Yemen Identity Document Intelligence Engine** · *Project Lead, 3-person team · built for [S2D](https://s2dsys.com)*
+  AI identity verification for Yemeni national ID documents. My Arabic OCR and document-understanding component is complete; we're now integrating face liveness and face verification into one API-first pipeline.
 
-## 🚀 Selected Projects
+## 🚀 Featured Projects
 
-| Project | Description | Stack |
+| Project | What it does | Stack |
 |---|---|---|
-| **Taskly** | Production professional-services mobile platform connecting users with verified technicians — live on Google Play with 200+ professionals and 100+ users | React Native, Node.js, MongoDB |
-| **AI Answer Sheet Evaluator** | OCR-to-evaluation pipeline combining BERT semantic scoring with GPT-4o generated contextual feedback | React, FastAPI, BERT, GPT-4o, Ollama, MongoDB |
-| **PhishX** | Containerized GenAI phishing simulator with Behavioral Risk Scoring and Explainable AI (XAI) training modules | FastAPI, PostgreSQL, Docker, Ollama, Mistral |
-| **IoT Environmental Monitoring System** | Real-time telemetry monitoring system with connected sensor networks and live dashboard — published at IEEE, 2026 | Arduino UNO, ESP8266, C++, WebSockets |
+| **[AI Supply Chain Guardian](https://github.com/alialtam/AI-Supply-Chain-Guardian-v2)** | Checks AI-generated code *before* it's accepted. 8 FastAPI microservices (7 detectors + a LangGraph trust engine) return an explainable Accept / Review / Reject verdict. Includes **CipherGuard** for hallucinated packages ("slopsquatting") and a Copilot hook that blocks unsafe file writes — 12/12 correct in a live demo | Python, FastAPI, LangGraph, XGBoost, SHAP, React, PostgreSQL, Redis, Docker |
+| **[AI Multi-Agent IoT Monitoring](https://github.com/alialtam/hvac-multi-agent)** | A LangGraph supervisor runs 5 AI agents that detect HVAC faults, diagnose causes, estimate energy cost and draft maintenance tickets. Caught 50/50 faults on a held-out test set (8-min median detection) | Python, MQTT, LangGraph, scikit-learn, FastAPI, React, Docker |
+| **[PhishX](https://github.com/alialtam/PhishX)** | Multi-tenant phishing-simulation and awareness SaaS. Local LLMs learn an organization's email style to generate realistic campaigns, with SOC risk analytics and zero PII leaving the network | FastAPI, PostgreSQL, React, Docker, Ollama |
+| **[AI Answer Sheet Evaluator](https://github.com/alialtam/AI-Powered-Handwritten-Answer-Sheet-Evaluator)** | OCR → NLP → LLM pipeline that reads handwritten answer sheets, grades them by meaning with BERT, and writes feedback with local LLMs | React, FastAPI, MongoDB, BERT, GPT-4o-mini, Ollama |
+| **Taskly (Mehan)** | My startup: a professional-services app connecting users with verified professionals across Yemen — live on Google Play with 200+ verified professionals | React Native, Node.js, MongoDB |
+| **[Smart HVAC Platform](https://github.com/alialtam/smart-hvac-platform)** | IoT platform streaming real-time MQTT telemetry into ThingsBoard, with alarms, two-way device control and a mobile app | Python, MQTT, ThingsBoard, FastAPI, React Native |
 
-*See [pinned repositories](https://github.com/alialtam?tab=repositories) below for more.*
+*More in my [repositories](https://github.com/alialtam?tab=repositories).*
 
 ## 📄 Publications
 
-- *"Development of a Cost-Effective IoT-Based System for Real-Time Monitoring and Management of Carbon Monoxide and Methane Levels"* — IEEE, 2026
+- *"Development of a Cost-Effective IoT-Based System for Real-Time Monitoring and Management of Carbon Monoxide and Methane Levels"* — [IEEE, 2026](https://ieeexplore.ieee.org/document/11371172)
 - *"Analyzing the Past and Projecting the Future: Jute as an Eco-Friendly Solution to Plastic"* — Grenze Scientific Society, 2024
-- *"Taskly: A Mobile App for Digital Solution to Accessing Professional Services in Yemen"* — IEEE, 2026
+- *"Taskly: A Mobile App for Digital Solution to Accessing Professional Services in Yemen"* — Conference Presentation (Publication Pending)
+
+Full list on [Google Scholar](https://scholar.google.com/citations?user=vhYO6DMAAAAJ&hl=en).
 
 ## 🛠️ Tech Stack
 
-**AI Engineering & Orchestration**
+**AI, Agents & ML**
 ![LangGraph](https://img.shields.io/badge/-LangGraph-1C3C3C?style=flat)
-![Ollama](https://img.shields.io/badge/-Ollama-000000?style=flat)
 ![OpenAI](https://img.shields.io/badge/-OpenAI_APIs-412991?style=flat&logo=openai&logoColor=white)
-![Hugging Face](https://img.shields.io/badge/-Transformers%2FBERT-FFD21E?style=flat&logoColor=black)
+![Ollama](https://img.shields.io/badge/-Ollama-000000?style=flat)
+![BERT](https://img.shields.io/badge/-BERT-FFD21E?style=flat&logoColor=black)
 ![OCR](https://img.shields.io/badge/-OCR_Pipelines-8A2BE2?style=flat)
+![scikit-learn](https://img.shields.io/badge/-scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white)
+![XGBoost](https://img.shields.io/badge/-XGBoost-189FDD?style=flat)
 
-**Backend, Telemetry & Systems**
+**Languages**
+![Python](https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![Java](https://img.shields.io/badge/-Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
+![C++](https://img.shields.io/badge/-C++-00599C?style=flat&logo=cplusplus&logoColor=white)
+![SQL](https://img.shields.io/badge/-SQL-4479A1?style=flat)
+
+**Backend, IoT & DevOps**
 ![FastAPI](https://img.shields.io/badge/-FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
 ![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat&logo=node.js&logoColor=white)
 ![Express](https://img.shields.io/badge/-Express-000000?style=flat&logo=express&logoColor=white)
+![MQTT](https://img.shields.io/badge/-MQTT-660066?style=flat&logo=mqtt&logoColor=white)
 ![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat&logo=docker&logoColor=white)
-![REST APIs](https://img.shields.io/badge/-REST_APIs-blue?style=flat)
+![GitHub Actions](https://img.shields.io/badge/-GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
+![Linux](https://img.shields.io/badge/-Linux-FCC624?style=flat&logo=linux&logoColor=black)
+![Git](https://img.shields.io/badge/-Git-F05032?style=flat&logo=git&logoColor=white)
 
 **Frontend & Mobile**
 ![React](https://img.shields.io/badge/-React-61DAFB?style=flat&logo=react&logoColor=black)
 ![React Native](https://img.shields.io/badge/-React_Native-61DAFB?style=flat&logo=react&logoColor=black)
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=white)
 
-**Databases & Storage**
+**Databases**
 ![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/-MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
 ![MySQL](https://img.shields.io/badge/-MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
-![Git](https://img.shields.io/badge/-Git-F05032?style=flat&logo=git&logoColor=white)
+![Redis](https://img.shields.io/badge/-Redis-DC382D?style=flat&logo=redis&logoColor=white)
 
 ## 📫 Reach Me
 
 - Email: [ali.naif04@gmail.com](mailto:ali.naif04@gmail.com)
-- LinkedIn: [linkedin.com/in/ali-naif-66a3aa23a/](https://www.linkedin.com/in/ali-naif-66a3aa23a/)
+- LinkedIn: [linkedin.com/in/ali-naif-66a3aa23a](https://www.linkedin.com/in/ali-naif-66a3aa23a/)
 - Google Scholar: [Ali Naif Al-Tam](https://scholar.google.com/citations?user=vhYO6DMAAAAJ&hl=en)
