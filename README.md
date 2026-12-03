@@ -1,8 +1,8 @@
 # Hi, I'm Ali Naif Al-Tam 👋
 
-**AI Software Engineer · Full-Stack & GenAI Developer** — Final-year B.Tech CSE (AI/ML Specialization) at Symbiosis Institute of Technology, Pune
+**AI Software Engineer · Full-Stack Developer** — Final-year B.Tech CSE (AI/ML Specialization) at Symbiosis Institute of Technology, Pune
 
-I build AI systems that hold up outside a notebook: multi-agent pipelines with LangGraph, security tooling for AI-generated code, OCR and document intelligence, and production backends behind real apps. I also enjoy real-time, device-connected systems — MQTT telemetry, IoT pipelines and live dashboards.
+I like building complete, working applications that put AI to practical use, from the backend and data pipeline to the interface people actually use. My projects span LLM-based agents, OCR, security tools, IoT systems and mobile apps, and I'm always learning as I go.
 
 ## 🔭 Currently Building
 
